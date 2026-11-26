@@ -1,4 +1,4 @@
-# Hi, I'm Anh (Nathan) 👋
+# Hi, I'm Anh Tuan (Nathan) 👋
 
 Full-stack engineer with 8+ years of experience. React and TypeScript first,
 now moving into AI engineering with Python and FastAPI.
