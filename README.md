@@ -1,14 +1,15 @@
 # Hi, I'm Anh Tuan (Nathan) 👋
 
-Full-stack engineer with 8+ years of experience. React and TypeScript first,
-now moving into AI engineering with Python and FastAPI.
+Full-stack AI engineer. I've been building web products since 2015: fintech,
+crypto / Web3, medical SaaS and CRM. React and TypeScript first, with Node.js
+and Python (FastAPI) on the back end.
 
 ## Background
-- Led a form-system rebuild with XState, improving rendering performance by 30%
-- Built a wallet platform for the FLOW network at Dapper Labs (Next.js, GraphQL, XState)
-- Created a component library and introduced an Nx monorepo for a medical SaaS platform
-- Developed document-processing services and a Docker-based deployment process on AWS
-- Founder of [Gambasoft](https://gambasoft.com): my own products plus web, cloud and AI work for clients
+- Built AI document-processing services that extract structured data from PDF and Word files with OpenAI, with validation and a human review step
+- Led a form-system rebuild with XState, improving render performance by 30%
+- Built the account platform for managing crypto wallets on the FLOW network at Dapper Labs (Next.js, GraphQL, XState)
+- Created a component library and Nx monorepo for a medical SaaS platform
+- Founder of [Gambasoft](https://gambasoft.com): client work in web, cloud and AI, moving toward my own products
 
 ## Stack
 TypeScript · React · Next.js · Node.js · Python (FastAPI) · XState · GraphQL · AWS · Docker
