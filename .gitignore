@@ -1,2 +1,8 @@
-.idea
+# Ignore everything
 /*
+
+# Track only agent config and documentation
+!/.gitignore
+!/CLAUDE.md
+!/README.md
+!/.claude/
