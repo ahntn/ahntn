@@ -37,7 +37,7 @@ Always destructure props via `$props()` at the top of `<script>`:
 
 ## Components
 
-- One component per `.svelte` file. File name in `PascalCase`.
+- One component per `.svelte` file. File name in `kebab-case`; the component is referenced by its import alias in `PascalCase`.
 - Keep the `<script lang="ts">` block at the top, then template, then `<style>` last.
 - Prefer Tailwind utility classes over `<style>` blocks. Use `<style>` only for styles that cannot be expressed in Tailwind.
 - Use `flowbite-svelte` components as the base. Never reimplement what Flowbite already provides.

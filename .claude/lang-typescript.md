@@ -37,7 +37,7 @@
 
 ## React / component conventions
 
-- One component per file. File name matches the component name in `PascalCase`.
+- One component per file. File name in `kebab-case`; the exported component name in `PascalCase`.
 - Prefer function components. Never use class components.
 - Keep components small — extract logic into custom hooks, not helpers inside the component file.
 - Do not put side effects directly in render — use `useEffect`, or better, lift them out of components entirely.
