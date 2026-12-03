@@ -30,6 +30,11 @@
 - Always throw `Error` objects (or subclasses), never strings or plain objects.
 - In async functions, let errors propagate to the caller unless this layer is the right place to handle them.
 
+## Exports
+
+- Always use `export const X = (...) =>` for exported functions — never `export function X(...)`.
+- Never use default exports. Every export must be named.
+
 ## Imports
 
 - Group imports: external packages first, then internal modules, separated by a blank line.
