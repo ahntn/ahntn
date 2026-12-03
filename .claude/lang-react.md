@@ -5,6 +5,7 @@ Supplements `.claude/lang-typescript.md`. React 18 with function components thro
 ## Components
 
 - One component per file. File name in `kebab-case`; the exported component in `PascalCase`.
+- Always use named exports — never default exports.
 - Never use class components.
 - Keep components focused — if a component needs more than ~3 hooks or its JSX exceeds a screen, extract.
 - Co-locate related files: `user-card.tsx`, `user-card.test.tsx`, `user-card.module.css` (if any) in the same folder.
